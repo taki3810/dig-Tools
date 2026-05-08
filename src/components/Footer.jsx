@@ -1,4 +1,4 @@
-import { Facebook, Instagram, Linkedin } from "lucide-react";
+import { Globe, Mail, MessageCircle } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -7,7 +7,8 @@ export default function Footer() {
         <div className="md:col-span-2">
           <h2 className="text-2xl font-black">DigiTools</h2>
           <p className="mt-4 max-w-sm text-sm leading-6 text-gray-400">
-            Premium digital tools for creators, professionals, and businesses. Work smarter with our suite of powerful tools.
+            Premium digital tools for creators, professionals, and businesses.
+            Work smarter with our suite of powerful tools.
           </p>
         </div>
 
@@ -28,12 +29,30 @@ export default function Footer() {
         </div>
 
         <div>
+          <h3 className="font-bold">Resources</h3>
+          <p className="mt-3 text-sm text-gray-400">Documentation</p>
+          <p className="mt-2 text-sm text-gray-400">Help Center</p>
+          <p className="mt-2 text-sm text-gray-400">Community</p>
+          <p className="mt-2 text-sm text-gray-400">Contact</p>
+        </div>
+
+        <div>
           <h3 className="font-bold">Social Links</h3>
+
           <div className="mt-4 flex gap-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-gray-950"><Facebook size={17} /></span>
-            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-gray-950"><Instagram size={17} /></span>
-            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-gray-950"><Linkedin size={17} /></span>
+            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-gray-950">
+              <Globe size={17} />
+            </span>
+
+            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-gray-950">
+              <Mail size={17} />
+            </span>
+
+            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-gray-950">
+              <MessageCircle size={17} />
+            </span>
           </div>
+
           <p className="mt-5 text-sm text-gray-400">support@digitools.com</p>
         </div>
       </div>

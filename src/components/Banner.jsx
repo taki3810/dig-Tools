@@ -1,5 +1,5 @@
 import { Play, Sparkles } from "lucide-react";
-import heroImage from "../assets/hero-digital.svg";
+import heroImage from "../assets/banner.png";
 
 export default function Banner({ setActiveSection }) {
   return (
