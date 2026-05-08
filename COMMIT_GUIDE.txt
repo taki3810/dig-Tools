@@ -1,0 +1,13 @@
+This project includes a local .git folder with meaningful commits.
+
+To push this existing commit history to GitHub:
+
+1. Create an empty GitHub repository.
+2. Open terminal inside this extracted project folder.
+3. Run:
+
+git remote add origin YOUR_GITHUB_REPOSITORY_URL
+git branch -M main
+git push -u origin main
+
+Do not upload files by drag-and-drop if your teacher checks the commit history.
